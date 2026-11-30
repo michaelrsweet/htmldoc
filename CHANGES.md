@@ -1,6 +1,12 @@
 Changes in HTMLDOC
 ==================
 
+v1.9.26 - YYYY-MM-DD
+--------------------
+
+- Fixed support for Zapf-Dingbats (Issue #578)
+
+
 v1.9.25 - 2026-10-28
 --------------------
 

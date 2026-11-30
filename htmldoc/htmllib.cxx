@@ -1178,7 +1178,7 @@ htmlReadFile(tree_t     *parent,	// I - Parent tree entry
         	t->typeface = TYPE_SYMBOL;
 		break;
 	      }
-	      else if (!strcasecmp(font, "dingbat"))
+	      else if (!strcasecmp(font, "dingbats"))
 	      {
         	t->typeface = TYPE_DINGBATS;
 		break;
@@ -1304,7 +1304,7 @@ htmlReadFile(tree_t     *parent,	// I - Parent tree entry
         	t->typeface = TYPE_SYMBOL;
 		break;
 	      }
-	      else if (!strcasecmp(font, "dingbat"))
+	      else if (!strcasecmp(font, "dingbats"))
 	      {
         	t->typeface = TYPE_DINGBATS;
 		break;
