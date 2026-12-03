@@ -26,6 +26,11 @@ CentOS 8/Fedora 23+/RHEL 8:
     sudo dnf groupinstall 'Development Tools'
     sudo dnf install cups-devel libjpeg-turbo-devel libpng-devel zlib-devel
 
+SLES/openSUSE:
+
+    sudo zypper install gcc gcc-c++ make cups-devel libjpeg8-devel \
+        libpng16-devel zlib-devel
+
 Debian/Raspbian/Ubuntu:
 
     sudo apt-get install build-essential libcups2-dev libjpeg-dev libpng-dev \
